@@ -1,0 +1,24 @@
+# Ignore everything
+*
+
+# Except these files
+!.gitignore
+!Plan.md
+!Initial-idea-discussion.txt
+
+# Track scripts
+!scripts/
+!scripts/**
+!scripts/**/*
+
+# Track data eval sets (but not generated corpus - too large)
+!data/
+!data/eval/
+!data/eval/**
+!data/eval/**/*
+
+# Ignore generated corpus and venv
+data/synthetic_corpus/
+.venv/
+__pycache__/
+*.pyc
